@@ -1,0 +1,23 @@
+{
+  "name": "Serio 2",
+  "short_name": "Serio 2",
+  "description": "Compañero de Magic: The Gathering para el grupo: partidas, torneos, planos, cartas y colección.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#06050c",
+  "theme_color": "#06050c",
+  "categories": ["games", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Jugar partida", "url": "./#/partida" },
+    { "name": "Torneos", "url": "./#/torneos" },
+    { "name": "Buscar cartas", "url": "./#/cartas" }
+  ]
+}
